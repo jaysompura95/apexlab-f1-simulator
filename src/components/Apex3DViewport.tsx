@@ -166,7 +166,7 @@ export const Apex3DViewport: React.FC<Apex3DViewportProps> = ({
     // Load user-uploaded Formula_1_mesh.fbx (by Dil Afroze Ahmad)
     const fbxLoader = new FBXLoader();
     fbxLoader.load(
-      '/models/Formula_1_mesh.fbx',
+      `${import.meta.env.BASE_URL}models/Formula_1_mesh.fbx`,
       (fbx) => {
         const box = new THREE.Box3().setFromObject(fbx);
         const size = new THREE.Vector3();

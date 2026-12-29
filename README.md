@@ -10,7 +10,7 @@
 [![Vite](https://img.shields.io/badge/Vite-Bundler-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-e10600?style=for-the-badge)](LICENSE)
 
-[View Repository](https://github.com/jaysompura95/apexlab-f1-simulator) · [Report Bug](https://github.com/jaysompura95/apexlab-f1-simulator/issues)
+[🚀 Live Demo](https://jaysompura95.github.io/apexlab-f1-simulator/) · [View Repository](https://github.com/jaysompura95/apexlab-f1-simulator) · [Report Bug](https://github.com/jaysompura95/apexlab-f1-simulator/issues)
 
 </div>
 
