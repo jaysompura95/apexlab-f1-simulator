@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: #06080c;
+  color: #e2e8f0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Motorsport precision range slider */
+input[type='range'].f1-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 1px;
+  background: #1e2530;
+  outline: none;
+}
+
+input[type='range'].f1-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 16px;
+  border-radius: 1px;
+  background: #e10600;
+  border: 1px solid #ffffff;
+  cursor: pointer;
+}
+
+input[type='range'].f1-slider::-webkit-slider-thumb:hover {
+  background: #ff1e17;
+}
